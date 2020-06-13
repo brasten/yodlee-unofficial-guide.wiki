@@ -1,9 +1,9 @@
 [1.1-migration]: https://developer.yodlee.com/Yodlee_API/docs/v1_1/Migrating_Yodlee_API_1_0_To_1_1_New
 
-# Overview
-
 ⚠️ This page makes heavy use of document-specific terms. Yodlee's documentation tends to be all over the board
-on this topic. Please review the [document definitions](Home) if needed.
+on this topic. Please review the [document definitions](Home#definitions) if needed.
+
+# Overview
 
 ~~~
 ┌─────────────┐            ┌────────┐           ┌──────────────┐
