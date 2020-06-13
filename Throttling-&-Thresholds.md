@@ -26,4 +26,7 @@ The exact details are not clear.
 
 Per internal communication, **X** is currently **30**.
 
-Tends to lock out users if they aggregate more than X "accounts." I believe this to mean ProviderAccounts, not Accounts. Can have users "whitelisted" through support, it seems. The exact mechanism and intent of this is not understood.
+Tends to *lock out* users if they aggregate more than X "accounts." I believe this to mean ProviderAccounts, not Accounts. Can have users "whitelisted" through support, it seems. The exact mechanism and intent of this is not understood.
+
+- "lock out" means that users report Fastlink is giving them "Max Threshold" error messages when they try to
+  refresh or edit accounts.
