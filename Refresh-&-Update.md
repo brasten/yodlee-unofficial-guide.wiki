@@ -2,6 +2,9 @@
 
 # Overview
 
+⚠️ This page makes heavy use of document-specific terms. Yodlee's documentation tends to be all over the board
+on this topic. Please review the [document definitions](/Home) if needed.
+
 ~~~
 ┌─────────────┐            ┌────────┐           ┌──────────────┐
 │ Institution │──REFRESH──▶│ Yodlee │──UPDATE──▶│ API Customer │
