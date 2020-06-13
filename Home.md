@@ -1,9 +1,13 @@
+# Yodlee YSL 1.1: The Unofficial Companion Guide
 
-# Yodlee: The Unofficial Guide to YSL
+This is an attempt to capture and understand many areas of Yodlee's system that are surprising, poorly documented, or simply not yet understood (by myself, or many others).
 
-Questions and information about Yodlee's APIs that are not well documented (or hard to find).
+This is NOT intended to document the parts of Yodlee's API that are already well-documented. Though, certainly,
+in the context of documented surprising behavior it will often be necessary to describe what the expected
+behavior is.
 
-If you have any additional confusing, unexpected or undocumented behaviors please submit an issue or PR.
+If you have additional confusing, unexpected or undocumented behaviors please do contribute (through issues or PR).
+
 If your experience or understanding differs from that described here, let us know! This whole exercise is
 an experiment in collectively documenting the messy bits.
 
