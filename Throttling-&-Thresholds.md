@@ -6,11 +6,11 @@ cannot be refreshed again. The value seems to be **15 minutes** generally.
 
 This affects the `providerAccount.datasets[].updateEligibility` field.
 
-⚠️ I have observed some instances where the refresh cool-down period doesn't even appear to apply. I'm
+* ⚠️ I have observed some instances where the refresh cool-down period doesn't even appear to apply. I'm
 not aware of why that would be or if it is intentional or a fluke.
-
-⚠️ `updateEligibility` switches from `DISALLOWED` to `ALLOWED` after the cool-down period expires. However,
-it does not appear that this qualifies as a Refresh Event (no webhook is received). Open question: does this count as a Data Extract event?
+* ⚠️ `updateEligibility` switches from `DISALLOWED` to `ALLOWED` after the cool-down period expires. However,
+it does not appear that this qualifies as a Refresh Event (no webhook is received).
+  * *Open question: does this count as a Data Extract event?*
 
 ### "max_refresh_threshold"
 
