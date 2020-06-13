@@ -14,15 +14,15 @@ it does not appear that this qualifies as a Refresh Event (no webhook is receive
 
 ### "max_refresh_threshold"
 
-Maximum of **<number>** **[interactive|auto]** refreshes per **<unit>** per day.
+Maximum of **[number]** **[interactive|auto]** refreshes per **[unit]** per day.
 
 The exact details are not clear.
-- *<number>* seems to be **10**.
-- *<unit>* is ...? User? ProviderAccount? (If user, what if they have more than <number> provider accounts? Pick your favorite?)
+- *[number]* seems to be **10**.
+- *[unit]* is ...? User? ProviderAccount? (If user, what if they have more than *[number]* provider accounts? Pick your favorite?)
 - Interactive Refreshes only? I assume this doesn't apply to Auto Updates. *(NOTE: this would be a big important detail to discover if it DOES apply to Auto Updates!)*
 
 ### "user_total_requests_limit"
 
-Per internal communication, *<X>* is currently **30**.
+Per internal communication, **X** is currently **30**.
 
 Tends to lock out users if they aggregate more than X "accounts." I believe this to mean ProviderAccounts, not Accounts. Can have users "whitelisted" through support, it seems. The exact mechanism and intent of this is not understood.
